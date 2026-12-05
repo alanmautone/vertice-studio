@@ -1,133 +1,238 @@
 <div align="center">
 
-<img src="assets/icono.png" width="96" alt="Vértice Studio">
+<img src="assets/icono.png" width="88" alt="Vértice Studio">
 
 # Vértice Studio
 
-**Editor de video para Windows: simple, rápido y sin internet.**
+### Edición de video profesional, directo en tu PC.
 
-Subtítulos automáticos, texto a voz, efectos y exportación lista para cada red social.
-
-[![Versión](https://img.shields.io/github/v/release/KINGADMINDS/vertice-studio?label=versi%C3%B3n&color=22c8d6)](../../releases/latest)
-[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0b0c0f?logo=windows&logoColor=white)](#-requisitos)
-[![Sin internet](https://img.shields.io/badge/funciona-sin%20internet-22c8d6)](#-qué-podés-hacer)
-[![Descargas](https://img.shields.io/github/downloads/KINGADMINDS/vertice-studio/total?label=descargas&color=0b0c0f)](../../releases)
+Subtítulos con reconocimiento de voz local · Voces neuronales · Vista previa acelerada por GPU · Exportación optimizada para cada plataforma
 
 <br>
 
-<a href="../../releases/latest"><img src="https://img.shields.io/badge/Descargar_para_Windows-22c8d6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar para Windows" height="44"></a>
+[![Versión](https://img.shields.io/github/v/release/KINGADMINDS/vertice-studio?label=versi%C3%B3n&color=22c8d6&style=flat-square)](../../releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0b0c0f?logo=windows&logoColor=white&style=flat-square)](#-requisitos)
+[![Precio](https://img.shields.io/badge/precio-gratis-22c8d6?style=flat-square)](#-preguntas-frecuentes)
+[![Descargas](https://img.shields.io/github/downloads/KINGADMINDS/vertice-studio/total?label=descargas&color=0b0c0f&style=flat-square)](../../releases)
+
+<br>
+
+<a href="../../releases/latest"><img src="https://img.shields.io/badge/Descargar_para_Windows-22c8d6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar para Windows" height="46"></a>
+
+<sub>Windows 10 y 11 · 64 bits · Sin cuenta · Sin marca de agua</sub>
 
 <br><br>
 
-<img src="assets/portada.jpg" alt="Vértice Studio en una laptop" width="100%">
+<img src="assets/portada.jpg" alt="Vértice Studio" width="100%">
 
 </div>
 
----
+<br>
 
-## ✨ Qué podés hacer
+## Todo el estudio, en una sola app
 
-| | Función | Detalle |
-|:-:|---|---|
-| 💾 | **Proyectos que se guardan solos** | Al abrir la app ves todos tus proyectos con su portada y seguís donde lo dejaste. |
-| 💬 | **Subtítulos automáticos** | Se generan en tu PC, sincronizados palabra por palabra, con 15 estilos animados. |
-| 🗣️ | **Texto a voz** | 10 voces y 31 idiomas, sin conexión. |
-| 📱 | **Exportar según la red** | Elegís YouTube, TikTok, Reels, WhatsApp… y la app te recomienda resolución, fps y calidad según tu video. |
-| 🎨 | **Efectos, filtros y LUT** | Filtros de cine, efectos animados e importación de LUT `.cube`. |
-| 🔀 | **Más de 50 transiciones** | Se arrastran entre clips y se ven igual en la vista previa y en el video final. |
-| 🎯 | **Fotogramas clave** | Animá posición, escala, rotación y opacidad. |
-| 📐 | **Todos los formatos** | 16:9, 9:16, 1:1, 4:5, 4:3 y 21:9, con fondo desenfocado automático. |
-| ✂️ | **Edición múltiple** | Seleccioná varios clips o subtítulos con un recuadro y cambialos todos juntos. |
+Vértice Studio reúne en una app lo que hoy se reparte entre varios servicios: transcripción, locución, corrección de color, efectos y exportación para redes. Todo se procesa en tu equipo: sin suscripciones, sin marcas de agua y sin subir tus videos a ningún servidor.
 
-## 🖼️ Capturas
+<table>
+<tr>
+<td width="25%" valign="top">
 
-| Subtítulos automáticos | Editar todo junto | Exportar para cada red |
-|:-:|:-:|:-:|
-| <img src="assets/subtitulos.jpg" alt="Subtítulos automáticos"> | <img src="assets/seleccion.jpg" alt="Selección múltiple"> | <img src="assets/exportar.jpg" alt="Exportar"> |
+### 🔒 Privado
+La transcripción, la voz y el render ocurren en tu PC. Tus videos se quedan en tu PC.
 
-## ⬇️ Descargar e instalar
+</td>
+<td width="25%" valign="top">
 
-1. Entrá a **[Releases](../../releases/latest)** y bajá `VerticeStudio-Instalador-x.x.x.exe` (en «Assets»).
-2. Abrí el instalador.
-3. Si Windows muestra **«Windows protegió su PC»**, hacé clic en **Más información → Ejecutar de todas formas**.
-   <sub>El aviso aparece porque el instalador todavía no tiene firma digital.</sub>
-4. Elegí la carpeta (o dejá la que viene). Queda un acceso directo en el Escritorio y en el menú Inicio.
+### ⚡ Tiempo real
+Composición por GPU: efectos, LUT y transiciones se ven al instante, sin esperar un render.
+
+</td>
+<td width="25%" valign="top">
+
+### 🎯 Fiel al resultado
+La vista previa y el video final usan la misma matemática de color y composición. Lo que ves es lo que exportás.
+
+</td>
+<td width="25%" valign="top">
+
+### 💎 Sin letra chica
+Gratis, sin cuenta, sin suscripción y sin marca de agua. Funciona sin conexión.
+
+</td>
+</tr>
+</table>
+
+## 🎬 En acción
+
+<div align="center">
+<img src="assets/demo.gif" alt="Subtítulos automáticos en Vértice Studio" width="100%">
+</div>
+
+## Funciones destacadas
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+
+### 💬 Subtítulos automáticos
+Reconocimiento de voz con **Whisper**, que corre en tu PC.
+
+- Tiempos exactos palabra por palabra
+- **15 estilos animados**: karaoke, resaltado, aparición, pop…
+- Editás todos los subtítulos a la vez: estilo, tamaño y posición
+- Exportación a `.srt` para YouTube y otras plataformas
+
+</td>
+<td width="50%"><img src="assets/subtitulos.jpg" alt="Subtítulos automáticos"></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/seleccion.jpg" alt="Edición multipista"></td>
+<td width="50%" valign="middle">
+
+### ✂️ Edición precisa
+Una línea de tiempo multipista pensada para trabajar rápido.
+
+- Imán y pista principal magnética
+- Selección múltiple con recuadro y cambios en grupo
+- Cortes y recortes al cursor con una tecla
+- **6 formatos** (16:9, 9:16, 1:1, 4:5, 4:3, 21:9) con fondo desenfocado automático
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle">
+
+### 📤 Exportación inteligente
+Elegís dónde vas a publicar y Vértice ajusta todo según tu material original.
+
+- **9 plataformas**: YouTube, Shorts, TikTok, Reels, Instagram, Facebook, X, LinkedIn y WhatsApp
+- Resolución, fps, tasa de bits y audio recomendados, con la explicación de cada uno
+- H.264 + AAC **hasta 4K y 60 fps**, volumen normalizado a **−14 LUFS**
+- Avisos de formato, duración y zonas que tapa la interfaz de cada red
+
+</td>
+<td width="50%"><img src="assets/exportar.jpg" alt="Exportación por plataforma"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 Color, efectos y transiciones
+- **23 filtros** y **8 LUT** de color, más importación de LUT `.cube`
+- **26 efectos** con intensidad ajustable
+- **105 transiciones**, incluida la colección GL Transitions
+- **Fotogramas clave** para posición, escala, rotación y opacidad
+
+</td>
+<td width="50%" valign="top">
+
+### 🗣️ Voces neuronales
+- Texto a voz con **10 voces** y **31 idiomas**
+- Convertí tus textos o subtítulos en una locución sincronizada
+- Se genera en tu PC, sin internet
+
+</td>
+</tr>
+</table>
+
+## 📋 Especificaciones
+
+| | |
+|---|---|
+| **Importa** | Video: MP4, MOV, MKV, AVI, WebM, M4V, WMV, MTS · Audio: MP3, WAV, AAC, M4A, OGG, FLAC · Imagen: PNG, JPG, WebP, BMP, GIF |
+| **Exporta** | MP4 (H.264 + AAC) · 720p, 1080p, 2K y 4K · 24, 25, 30, 50 y 60 fps · subtítulos `.srt` |
+| **Motores** | FFmpeg 6 · Whisper (whisper.cpp) · Supertonic 3 · WebGL 2 |
+| **Proyectos** | Guardado automático continuo y biblioteca con vista previa · archivo `.vrt` |
+| **Interfaz** | Español |
 
 ## 💻 Requisitos
 
-| | Mínimo |
+| | |
 |---|---|
-| 🪟 Sistema | Windows 10 u 11, 64 bits |
-| 🧠 Memoria | 8 GB de RAM (recomendado) |
-| 💽 Espacio | ~600 MB instalado |
-| 🌐 Internet | No hace falta |
+| **Sistema** | Windows 10 u 11 de 64 bits |
+| **Memoria** | 8 GB de RAM (recomendado) |
+| **Gráficos** | Compatible con WebGL 2 (la mayoría de las placas e integradas actuales) |
+| **Espacio** | ~600 MB |
+| **Conexión** | No hace falta |
 
-## 🚀 Primeros pasos
+## ⬇️ Instalación
 
-1. **Nuevo proyecto** → arrastrá tus videos, fotos o música a la ventana.
-2. Llevalos a la línea de tiempo y editá.
-3. En la pestaña **Texto** generá los subtítulos con un clic.
-4. **Exportar** → elegí dónde lo vas a subir y listo.
+1. Descargá `VerticeStudio-Instalador-x.x.x.exe` desde **[Releases](../../releases/latest)**.
+2. Abrilo y seguí los pasos. Se crea un acceso directo en el Escritorio y en el menú Inicio.
+
+> [!NOTE]
+> Si Windows muestra **«Windows protegió su PC»**, elegí **Más información → Ejecutar de todas formas**. El aviso aparece porque el instalador todavía no tiene firma digital.
 
 <details>
 <summary><b>⌨️ Atajos de teclado</b></summary>
+<br>
 
 | Atajo | Acción |
 |---|---|
 | `Espacio` | Reproducir / pausar |
-| `Ctrl + B` | Cortar en el cursor |
-| `Ctrl + D` | Duplicar |
-| `Supr` | Borrar |
+| `Ctrl` `B` | Cortar en el cursor |
 | `Q` / `W` | Recortar el inicio / el final hasta el cursor |
-| `Ctrl + Z` / `Ctrl + Y` | Deshacer / rehacer |
-| `Ctrl + I` | Importar archivos |
-| `Ctrl + E` | Exportar |
-| `Ctrl + S` | Guardar una copia `.vrt` |
+| `Ctrl` `D` | Duplicar |
+| `Supr` | Borrar |
+| `Ctrl` `Z` / `Ctrl` `Y` | Deshacer / rehacer |
+| `Ctrl` `I` | Importar |
+| `Ctrl` `E` | Exportar |
+| `Ctrl` `S` | Guardar una copia `.vrt` |
 
 </details>
 
 ## ❓ Preguntas frecuentes
 
 <details>
+<summary><b>¿Es gratis?</b></summary>
+<br>
+Sí. Sin suscripción, sin cuenta y sin marca de agua en tus videos.
+</details>
+
+<details>
+<summary><b>¿Mis videos se suben a algún lado?</b></summary>
+<br>
+No. Todo se procesa en tu PC. La única excepción es la «IA en línea», que es opcional y solo funciona si la configurás vos en Ajustes con tu propia clave. En ese caso, el audio se envía al servicio que elijas.
+</details>
+
+<details>
 <summary><b>¿Necesito internet?</b></summary>
-
-No. Editar, generar subtítulos, texto a voz y exportar funcionan sin conexión.
+<br>
+No. Editar, generar subtítulos y voces, y exportar funcionan sin conexión.
 </details>
 
 <details>
-<summary><b>¿Dónde quedan mis proyectos?</b></summary>
-
-Se guardan solos en `%APPDATA%\Vertice Studio\proyectos`. Los ves en la pantalla de inicio de la app. Con **Guardar** (`Ctrl + S`) también podés tener una copia en la carpeta que quieras.
-</details>
-
-<details>
-<summary><b>¿Cómo la desinstalo?</b></summary>
-
-*Configuración → Aplicaciones → Vertice Studio → Desinstalar*.
+<summary><b>¿Dónde se guardan mis proyectos?</b></summary>
+<br>
+Se guardan solos mientras editás, en <code>%APPDATA%\Vertice Studio\proyectos</code>. Los ves en la pantalla de inicio de la app.
 </details>
 
 <details>
 <summary><b>¿Hay versión para Mac o para el celular?</b></summary>
-
+<br>
 Por ahora, solo para Windows.
 </details>
 
-## 🐞 Reportar un problema
+<details>
+<summary><b>¿Cómo la desinstalo?</b></summary>
+<br>
+<i>Configuración → Aplicaciones → Vertice Studio → Desinstalar</i>.
+</details>
 
-Abrí un **[Issue](../../issues)** y contanos:
-- la versión (figura en el nombre del instalador);
-- qué hiciste y qué pasó;
-- una captura, si podés.
+## 🐞 Soporte
 
-## 📄 Condiciones de uso
+¿Encontraste un error o tenés una idea? Abrí un **[Issue](../../issues)** con la versión, los pasos que seguiste y una captura si podés.
 
-Vértice Studio es **gratis** para probar y usar. El programa es propiedad de sus autores: no está permitido venderlo, redistribuirlo ni modificarlo. Se ofrece «tal cual», sin garantías.
+## 📄 Licencia
 
-La voz de **Texto a voz** usa un modelo con licencia OpenRAIL-M. No se puede usar para engañar, para hacerse pasar por otra persona sin su consentimiento, ni para difundir contenido sin aclarar que es una voz sintética, entre otras restricciones.
+Vértice Studio es software gratuito de código cerrado. Podés instalarlo y usarlo sin costo. No está permitido venderlo, redistribuirlo ni modificarlo. Se ofrece «tal cual», sin garantías.
 
-Las condiciones completas y las licencias de los componentes de código abierto (FFmpeg, Electron, whisper.cpp y otros) están en **[LICENCIAS.md](LICENCIAS.md)**.
+**Texto a voz** usa un modelo con licencia OpenRAIL-M. No se puede usar para engañar, para hacerse pasar por otra persona sin su consentimiento ni para difundir contenido sin aclarar que la voz es sintética, entre otras restricciones. El detalle y las licencias de los componentes de código abierto (FFmpeg, Electron, whisper.cpp y otros) están en **[LICENCIAS.md](LICENCIAS.md)**.
+
+<br>
 
 <div align="center">
-<br>
-<sub>Hecho con 💙 para creadores de contenido.</sub>
+<sub>© 2026 Vértice Studio · Todos los derechos reservados</sub>
 </div>
