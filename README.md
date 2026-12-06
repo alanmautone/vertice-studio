@@ -198,7 +198,7 @@ Elegís dónde vas a publicar y Vértice ajusta todo según tu material original
 | **Exporta** | MP4 (H.264 + AAC) · 720p, 1080p, 2K y 4K · 24, 25, 30, 50 y 60 fps · subtítulos `.srt` |
 | **Motores** | FFmpeg 6 · Whisper (whisper.cpp) · Supertonic 3 · Voces de Windows (SAPI y OneCore) · WebGL 2 |
 | **Conexión con IA** | Servidor MCP incluido (Model Context Protocol, stdio) · Claude Desktop, Claude Code, Cursor y otros clientes MCP |
-| **Proyectos** | Guardado automático continuo y biblioteca con vista previa · archivo `.vrt` |
+| **Proyectos** | Guardado automático continuo y biblioteca con vista previa · archivo `.vrt` · plantillas reutilizables con huecos para tus videos |
 | **Interfaz** | Español |
 
 ## 💻 Requisitos
