@@ -10,10 +10,10 @@ Subtítulos con reconocimiento de voz local · Voces neuronales · Vista previa 
 
 <br>
 
-[![Versión](https://img.shields.io/github/v/release/KINGADMINDS/vertice-studio?label=versi%C3%B3n&color=22c8d6&style=flat-square)](../../releases/latest)
+[![Versión](https://img.shields.io/github/v/release/alanmautone/vertice-studio?label=versi%C3%B3n&color=22c8d6&style=flat-square)](../../releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0b0c0f?logo=windows&logoColor=white&style=flat-square)](#-requisitos)
 [![Precio](https://img.shields.io/badge/precio-gratis-22c8d6?style=flat-square)](#-preguntas-frecuentes)
-[![Descargas](https://img.shields.io/github/downloads/KINGADMINDS/vertice-studio/total?label=descargas&color=0b0c0f&style=flat-square)](../../releases)
+[![Descargas](https://img.shields.io/github/downloads/alanmautone/vertice-studio/total?label=descargas&color=0b0c0f&style=flat-square)](../../releases)
 
 <br>
 
@@ -62,6 +62,58 @@ Gratis, sin cuenta, sin suscripción y sin marca de agua. Funciona sin conexión
 </tr>
 </table>
 
+## 🆕 Novedades de la 1.5
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Conexión con IA (MCP)
+Conectá Vértice con **Claude Desktop**, **Claude Code**, **Cursor** o cualquier asistente compatible con MCP y pedile la edición con tus palabras.
+
+- Importa, corta, agrega textos, efectos, voces y subtítulos, y exporta
+- Mira cuadros del video para revisar su trabajo
+- Cada cambio se ve en la app y se deshace con `Ctrl` `Z`
+- Se activa en **Ajustes**, con un botón para Claude Desktop
+
+</td>
+<td width="50%" valign="top">
+
+### 🙈 Tapar datos
+Ocultá correos, nombres, patentes o pantallas con datos personales.
+
+- **Desenfocar**, **pixelar** o tapar con **color**
+- Marcás la zona arrastrando sobre el video
+- La máscara puede **seguir el movimiento** con fotogramas clave
+- El video final sale exactamente como la vista previa
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📝 Subtítulos `.srt` y `.vtt`
+Importá los subtítulos que ya tenés y editalos en una lista.
+
+- Soltá el archivo sobre la app; los acentos se leen bien venga de donde venga
+- Editá textos y tiempos, buscá y reemplazá, uní o borrá líneas
+- Corré todos los tiempos de una vez para sincronizar
+- Sumalos a los actuales o reemplazalos
+
+</td>
+<td width="50%" valign="top">
+
+### 🗣️ Voces de Windows
+El texto a voz ahora también usa las voces instaladas en Windows.
+
+- Voces de Windows (Raúl, Sabina y las de cada idioma) con control de **tono**
+- Compatibles con **voces SAPI de terceros**, incluidas las de **Loquendo** si las tenés instaladas con su licencia
+- Siguen las 10 voces neuronales propias, sin internet
+
+</td>
+</tr>
+</table>
+
 ## 🎬 En acción
 
 <div align="center">
@@ -80,7 +132,7 @@ Reconocimiento de voz con **Whisper**, que corre en tu PC.
 - Tiempos exactos palabra por palabra
 - **15 estilos animados**: karaoke, resaltado, aparición, pop…
 - Editás todos los subtítulos a la vez: estilo, tamaño y posición
-- Exportación a `.srt` para YouTube y otras plataformas
+- Importación y exportación de `.srt` y `.vtt`, con editor en lista
 
 </td>
 <td width="50%"><img src="assets/subtitulos.jpg" alt="Subtítulos automáticos"></td>
@@ -132,6 +184,7 @@ Elegís dónde vas a publicar y Vértice ajusta todo según tu material original
 - Texto a voz con **10 voces** y **31 idiomas**
 - Convertí tus textos o subtítulos en una locución sincronizada
 - Se genera en tu PC, sin internet
+- También usa las voces instaladas en Windows, con control de tono
 
 </td>
 </tr>
@@ -141,9 +194,10 @@ Elegís dónde vas a publicar y Vértice ajusta todo según tu material original
 
 | | |
 |---|---|
-| **Importa** | Video: MP4, MOV, MKV, AVI, WebM, M4V, WMV, MTS · Audio: MP3, WAV, AAC, M4A, OGG, FLAC · Imagen: PNG, JPG, WebP, BMP, GIF |
+| **Importa** | Video: MP4, MOV, MKV, AVI, WebM, M4V, WMV, MTS · Audio: MP3, WAV, AAC, M4A, OGG, FLAC · Imagen: PNG, JPG, WebP, BMP, GIF · Subtítulos: SRT, VTT |
 | **Exporta** | MP4 (H.264 + AAC) · 720p, 1080p, 2K y 4K · 24, 25, 30, 50 y 60 fps · subtítulos `.srt` |
-| **Motores** | FFmpeg 6 · Whisper (whisper.cpp) · Supertonic 3 · WebGL 2 |
+| **Motores** | FFmpeg 6 · Whisper (whisper.cpp) · Supertonic 3 · Voces de Windows (SAPI y OneCore) · WebGL 2 |
+| **Conexión con IA** | Servidor MCP incluido (Model Context Protocol, stdio) · Claude Desktop, Claude Code, Cursor y otros clientes MCP |
 | **Proyectos** | Guardado automático continuo y biblioteca con vista previa · archivo `.vrt` |
 | **Interfaz** | Español |
 
@@ -194,7 +248,19 @@ Sí. Sin suscripción, sin cuenta y sin marca de agua en tus videos.
 <details>
 <summary><b>¿Mis videos se suben a algún lado?</b></summary>
 <br>
-No. Todo se procesa en tu PC. La única excepción es la «IA en línea», que es opcional y solo funciona si la configurás vos en Ajustes con tu propia clave. En ese caso, el audio se envía al servicio que elijas.
+No. Todo se procesa en tu PC. Hay dos excepciones, las dos opcionales y apagadas de fábrica: la «IA en línea», que solo funciona si la configurás vos en Ajustes con tu propia clave (el audio se envía al servicio que elijas), y la «Conexión con IA (MCP)», con la que el asistente que uses recibe la información del proyecto y los cuadros que pida ver, según las condiciones de ese servicio.
+</details>
+
+<details>
+<summary><b>¿Cómo conecto una IA?</b></summary>
+<br>
+En <i>Ajustes → Conectar con IA (MCP)</i>, activá la conexión. Para <b>Claude Desktop</b> tocá «Agregar a Claude Desktop» y reinicialo. Para <b>Claude Code</b>, <b>Cursor</b> u otro cliente MCP, copiá el comando o la configuración que muestra la misma pantalla. La conexión funciona solo dentro de tu PC y, si Vértice está cerrado, el asistente lo abre.
+</details>
+
+<details>
+<summary><b>¿Trae las voces de Loquendo?</b></summary>
+<br>
+No: Loquendo es un producto comercial con su propia licencia y no se puede incluir. Si ya tenés sus voces instaladas en Windows, Vértice las detecta solas y aparecen marcadas en el panel de texto a voz.
 </details>
 
 <details>
