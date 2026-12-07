@@ -76,7 +76,7 @@ function film(root: HTMLElement) {
     const iw = img.naturalWidth, ih = img.naturalHeight;
     // cubre el recuadro; en el celular el recorte se corre a la derecha, donde está la laptop
     const k = Math.max(cw / iw, ch / ih);
-    const w = iw * k, h = ih * k, fx = mobile() ? 0.66 : 0.5;
+    const w = iw * k, h = ih * k, fx = mobile() ? 1 : 0.5; // en celular: el recuadro muestra del 27 % al 100 % del ancho, donde están la laptop y el teléfono
     ctx.fillStyle = '#050607';
     ctx.fillRect(0, 0, cw, ch);
     ctx.drawImage(img, (cw - w) * fx, (ch - h) / 2, w, h);

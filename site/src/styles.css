@@ -198,9 +198,9 @@ html:not(.js) .film-index, html:not(.js) .film-hint { display: none; }
   .btn-sm { margin-left: auto; }
   /* película: el video arriba a lo ancho y los textos debajo */
   .film { height: 820vh; }
-  .film-media { top: 0; bottom: auto; height: min(96vw, 50svh); }
+  .film-media { top: 0; bottom: auto; height: min(77vw, 50svh); }
   .film-poster img { object-position: 66% 50%; }
-  .film-copy { left: var(--pad); right: var(--pad); width: auto; top: calc(min(96vw, 50svh) + 26px); bottom: 56px; }
+  .film-copy { left: var(--pad); right: var(--pad); width: auto; top: calc(min(77vw, 50svh) + 26px); bottom: 56px; }
   .ch { top: 0; transform: translateY(var(--y, 0px)); }
   .ch-hero h1 { font-size: 44px; margin-bottom: 14px; }
   .ctas { margin: 22px 0 12px; }
