@@ -162,25 +162,64 @@ const pr = document.querySelector<HTMLElement>('[data-pro]');
 if (pr) pro(pr);
 bar();
 
-/* Al tocar un botón de descarga el .exe baja directo; este aviso confirma que empezó y explica el aviso de Windows. */
+/* Al tocar un botón de descarga el .exe baja directo; un aviso confirma que empezó y explica el cartel de Windows.
+   Vértice Studio es solo de 64 bits: si el navegador indica Windows de 32 bits, se avisa antes de bajar 400 MB que no van a servir.
+   La detección no es segura en todos los navegadores, así que siempre queda «Descargar igual». */
+async function windows32(): Promise<boolean> {
+  const uad = (navigator as Navigator & { userAgentData?: { getHighEntropyValues(h: string[]): Promise<Record<string, string>> } }).userAgentData;
+  if (uad) {
+    try {
+      const v = await uad.getHighEntropyValues(['platform', 'bitness']);
+      return v.platform === 'Windows' && v.bitness === '32';
+    } catch {
+      return false;
+    }
+  }
+  // Firefox: en Windows de 64 bits el agente dice Win64 o WOW64
+  const ua = navigator.userAgent;
+  return /Windows NT/.test(ua) && !/Win64|WOW64|x64|ARM64|aarch64/i.test(ua);
+}
+
+const WIN64_HELP = 'Para ver qué Windows tenés: Configuración → Sistema → Información → Tipo de sistema.';
+
 function downloads() {
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-download]')].filter((a) => a.href.endsWith('.exe'));
+  if (!links.length) return; // sin link directo (compilado sin conexión): los botones abren la página del release
   let toast: HTMLElement | null = null;
   let timer = 0;
-  document.querySelectorAll<HTMLAnchorElement>('[data-download]').forEach((a) => {
-    if (!a.href.endsWith('.exe')) return; // sin link directo (compilado sin conexión): abre la página del release
-    a.addEventListener('click', () => {
-      if (!toast) {
-        toast = document.createElement('div');
-        toast.className = 'dl-toast';
-        toast.setAttribute('role', 'status');
-        toast.innerHTML = '<p><b>Tu descarga empezó.</b> Cuando termine, abrí el instalador.</p><p>Si Windows muestra «Windows protegió tu PC», tocá <b>Más información → Ejecutar de todas formas</b>.</p><button type="button" aria-label="Cerrar aviso">×</button>';
-        toast.querySelector('button')!.addEventListener('click', () => toast!.classList.remove('on'));
-        document.body.append(toast);
-      }
-      requestAnimationFrame(() => toast!.classList.add('on'));
-      clearTimeout(timer);
-      timer = window.setTimeout(() => toast!.classList.remove('on'), 12000);
-    });
+  let is32 = false;
+  const show = (html: string, hide: boolean) => {
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.className = 'dl-toast';
+      toast.setAttribute('role', 'status');
+      document.body.append(toast);
+    }
+    toast.innerHTML = html + '<button type="button" class="dl-close" aria-label="Cerrar aviso">×</button>';
+    toast.querySelector('.dl-close')!.addEventListener('click', () => toast!.classList.remove('on'));
+    toast.querySelector<HTMLAnchorElement>('[data-anyway]')?.addEventListener('click', started);
+    requestAnimationFrame(() => toast!.classList.add('on'));
+    clearTimeout(timer);
+    if (hide) timer = window.setTimeout(() => toast!.classList.remove('on'), 12000);
+  };
+  const started = () => show('<p><b>Tu descarga empezó.</b> Cuando termine, abrí el instalador.</p><p>Si Windows muestra «Windows protegió tu PC», tocá <b>Más información → Ejecutar de todas formas</b>.</p>', true);
+  links.forEach((a) =>
+    a.addEventListener('click', (e) => {
+      if (!is32) return started();
+      e.preventDefault();
+      show(`<p><b>Tu Windows parece ser de 32 bits.</b> Vértice Studio necesita Windows de 64 bits, así que en esta PC no se va a poder instalar.</p><p>${WIN64_HELP}</p><p><a href="${a.href}" data-anyway>Mi Windows es de 64 bits: descargar igual</a></p>`, false);
+    })
+  );
+  windows32().then((v) => {
+    is32 = v;
+    if (!v) return;
+    const info = document.querySelector('.dl-info');
+    if (info && !document.querySelector('.dl-warn')) {
+      const p = document.createElement('p');
+      p.className = 'dl-warn';
+      p.innerHTML = `<b>Tu Windows parece ser de 32 bits.</b> Vértice Studio necesita Windows de 64 bits. ${WIN64_HELP}`;
+      info.after(p);
+    }
   });
 }
 downloads();

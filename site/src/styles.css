@@ -148,8 +148,11 @@ html:not(.js) .film-index, html:not(.js) .film-hint { display: none; }
 .dl-toast.on { opacity: 1; transform: none; visibility: visible; transition: opacity .25s, transform .25s; }
 .dl-toast p + p { margin-top: 8px; }
 .dl-toast b { color: var(--text); font-weight: 700; }
-.dl-toast button { position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border: 0; border-radius: 8px; background: none; color: var(--muted); font-size: 22px; line-height: 1; cursor: pointer; }
-.dl-toast button:hover { color: var(--text); background: var(--line); }
+.dl-toast a { color: var(--accent); font-weight: 700; }
+.dl-warn { margin-top: 14px; max-width: 52ch; padding: 14px 16px; border: 1px solid var(--line-2); border-left: 3px solid var(--accent); border-radius: 8px; background: var(--panel); color: var(--soft); font-size: 14px; font-weight: 500; line-height: 1.55; }
+.dl-warn b { color: var(--text); }
+.dl-toast .dl-close { position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border: 0; border-radius: 8px; background: none; color: var(--muted); font-size: 22px; line-height: 1; cursor: pointer; }
+.dl-toast .dl-close:hover { color: var(--text); background: var(--line); }
 @media (max-width: 760px) { .dl-toast { left: 16px; right: 16px; bottom: 16px; max-width: none; } }
 .get img { border-radius: 14px; box-shadow: 0 0 0 1px var(--line); }
 
