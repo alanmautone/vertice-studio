@@ -161,3 +161,26 @@ if (fr) film(fr);
 const pr = document.querySelector<HTMLElement>('[data-pro]');
 if (pr) pro(pr);
 bar();
+
+/* Al tocar un botón de descarga el .exe baja directo; este aviso confirma que empezó y explica el aviso de Windows. */
+function downloads() {
+  let toast: HTMLElement | null = null;
+  let timer = 0;
+  document.querySelectorAll<HTMLAnchorElement>('[data-download]').forEach((a) => {
+    if (!a.href.endsWith('.exe')) return; // sin link directo (compilado sin conexión): abre la página del release
+    a.addEventListener('click', () => {
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'dl-toast';
+        toast.setAttribute('role', 'status');
+        toast.innerHTML = '<p><b>Tu descarga empezó.</b> Cuando termine, abrí el instalador.</p><p>Si Windows muestra «Windows protegió tu PC», tocá <b>Más información → Ejecutar de todas formas</b>.</p><button type="button" aria-label="Cerrar aviso">×</button>';
+        toast.querySelector('button')!.addEventListener('click', () => toast!.classList.remove('on'));
+        document.body.append(toast);
+      }
+      requestAnimationFrame(() => toast!.classList.add('on'));
+      clearTimeout(timer);
+      timer = window.setTimeout(() => toast!.classList.remove('on'), 12000);
+    });
+  });
+}
+downloads();
