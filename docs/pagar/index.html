@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pagar Vertice Pro</title>
+<style>
+  :root { --bg: #0b0d10; --panel: #13161b; --line: #23272e; --text: #e8eaed; --muted: #8b939e; --accent: #22c8d6; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 15px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { min-height: 100%; display: grid; place-items: center; padding: 32px 20px; }
+  .card { width: 100%; max-width: 460px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 32px; text-align: center; }
+  .mark { display: inline-flex; align-items: center; gap: 8px; color: var(--accent); font-weight: 600; font-size: 13px; letter-spacing: .2px; }
+  .mark svg { width: 16px; height: 16px; }
+  h1 { color: #fff; font-size: 22px; font-weight: 650; margin: 14px 0 8px; letter-spacing: -.2px; }
+  p { color: var(--muted); margin: 0 0 6px; }
+  .spin { width: 28px; height: 28px; margin: 22px auto 4px; border-radius: 50%; border: 3px solid var(--line); border-top-color: var(--accent); animation: s .9s linear infinite; }
+  @keyframes s { to { transform: rotate(360deg); } }
+  .ok { width: 46px; height: 46px; margin: 18px auto 6px; border-radius: 50%; display: grid; place-items: center; background: rgba(34,200,214,.12); color: var(--accent); }
+  .ok svg { width: 24px; height: 24px; }
+  button { margin-top: 18px; height: 40px; padding: 0 20px; border-radius: 10px; border: 0; background: var(--accent); color: #06272b; font: inherit; font-weight: 600; cursor: pointer; }
+  .fine { margin-top: 22px; font-size: 12px; color: #6b7280; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <div class="mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"/></svg>Vertice Pro</div>
+
+    <section id="loading">
+      <h1>Abriendo el pago seguro…</h1>
+      <p>El pago lo procesa Paddle, nuestro revendedor autorizado.</p>
+      <div class="spin"></div>
+    </section>
+
+    <section id="done" hidden>
+      <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h1>¡Listo, gracias!</h1>
+      <p>Volvé a Vertice Studio: Pro se activa solo en unos segundos.</p>
+      <p>Si no lo ves, tocá <b>Ya pagué: activar</b> en la app.</p>
+      <p class="fine">Te llega el recibo por correo. Podés cerrar esta pestaña.</p>
+    </section>
+
+    <section id="closed" hidden>
+      <h1>No se completó el pago</h1>
+      <p>Cerraste la ventana de pago antes de terminar. No se te cobró nada.</p>
+      <button id="retry">Volver a intentar</button>
+    </section>
+
+    <section id="error" hidden>
+      <h1>Este enlace no es válido</h1>
+      <p>Abrí el pago desde Vertice Studio: <b>Tu cuenta → Ver Pro</b>.</p>
+    </section>
+  </div>
+</main>
+
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+  /* Tokens públicos de Paddle (client-side tokens: se pueden mostrar). «test_» = entorno de prueba, «live_» = cobros reales. */
+  const TOKEN = 'test_39dac7e58cf8aff0e91a20d97fa';
+  const show = (id) => ['loading', 'done', 'closed', 'error'].forEach((s) => { document.getElementById(s).hidden = s !== id; });
+  const txn = new URLSearchParams(location.search).get('_ptxn');
+  let paid = false;
+  if (!txn) show('error');
+  else {
+    if (TOKEN.startsWith('test_')) Paddle.Environment.set('sandbox');
+    Paddle.Initialize({
+      token: TOKEN,
+      checkout: { settings: { displayMode: 'overlay', theme: 'dark', locale: 'es', allowLogout: false } },
+      eventCallback(e) {
+        if (e.name === 'checkout.loaded') show('loading');
+        if (e.name === 'checkout.completed') { paid = true; show('done'); }
+        if (e.name === 'checkout.closed' && !paid) show('closed');
+      }
+    });
+    // con ?_ptxn en la dirección, Paddle.js abre el pago solo
+    document.getElementById('retry').onclick = () => { show('loading'); Paddle.Checkout.open({ transactionId: txn }); };
+  }
+</script>
+</body>
+</html>
