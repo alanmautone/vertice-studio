@@ -1,0 +1,15 @@
+{
+  "name": "vertice-studio-sitio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5210",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5211"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
