@@ -31,6 +31,10 @@ async function latestInstaller() {
 }
 const DL = await latestInstaller();
 console.log('Descarga:', DL.url);
+/* Pro se pide por WhatsApp (mismo número que la app: shared/pro.js CONTACT) */
+const WA = '5491164080941';
+const WA_TEXT = '+54 9 11 6408-0941';
+const WA_LINK = `https://wa.me/${WA}?text=${encodeURIComponent('Hola! Quiero Vertice Pro. ¿Cómo te pago?')}`;
 const dlInfo = [DL.version && 'Versión ' + DL.version, DL.size, 'Windows 10 y 11 de 64 bits'].filter(Boolean).join(' · ');
 
 /* Encabezado y pie compartidos, insertados al compilar: las páginas legales se leen sin JavaScript. */
@@ -46,7 +50,9 @@ function partials(): Plugin {
           .replaceAll('%BASE%', BASE)
           .replaceAll('%SITE%', SITE)
           .replaceAll('%DOWNLOAD%', DL.url)
-          .replaceAll('%DOWNLOAD_INFO%', dlInfo);
+          .replaceAll('%DOWNLOAD_INFO%', dlInfo)
+          .replaceAll('%WA_LINK%', WA_LINK)
+          .replaceAll('%WA_TEXT%', WA_TEXT);
       }
     }
   };

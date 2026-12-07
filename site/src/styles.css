@@ -127,6 +127,7 @@ html:not(.js) .film-index, html:not(.js) .film-hint { display: none; }
 .price b { color: #fff; font-size: 64px; font-weight: 700; letter-spacing: -0.04em; line-height: 1; }
 .price span { color: var(--soft); font-weight: 600; font-size: 15px; }
 .plan-note { color: var(--muted); font-size: 15px; }
+.plans-cta { display: flex; justify-content: center; margin: -8px 0 22px; }
 .plans-foot { display: grid; grid-template-columns: 1fr 1.3fr; gap: 48px; margin: 48px 0 40px; }
 .plans-incl { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; align-content: start; }
 .plans-incl li { padding-left: 28px; position: relative; color: var(--soft); font-weight: 600; }
